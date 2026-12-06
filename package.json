@@ -2,11 +2,11 @@
   "type": "module",
   "version": "0.0.0",
   "private": true,
-  "packageManager": "nub@0.11.2",
+  "packageManager": "nub@0.11.3",
   "devEngines": {
     "packageManager": {
       "name": "nub",
-      "version": "^0.11.2",
+      "version": "^0.11.3",
       "onFail": "ignore"
     }
   },
@@ -22,48 +22,48 @@
       },
       "types": {
         "@lumirelle/tsconfig": "^0.1.6",
-        "@types/node": "^26.6.6",
-        "typescript": "npm:typescript-native-bridge@^6.0.3-bridge.19.tsgo.7.0.2"
+        "@types/node": "^26.6.11",
+        "typescript": "npm:typescript-native-bridge@^6.0.3-bridge.22.tsgo.7.0.2"
       },
       "build": {
-        "tsdown": "^0.23.7"
+        "tsdown": "^0.23.8"
       },
       "docs": {
         "@iconify-json/svg-spinners": "^1.2.4",
         "@shikijs/vitepress-twoslash": "^4.6.0",
-        "@unocss/reset": "^66.13.0",
+        "@unocss/reset": "^66.13.1",
         "@vueuse/core": "^15.1.0",
         "floating-vue": "^5.4.0",
-        "oxc-minify": "^0.160.0",
+        "oxc-minify": "^0.161.0",
         "pinia": "^4.1.0",
-        "unocss": "^66.13.0",
+        "unocss": "^66.13.1",
         "unplugin-vue-components": "^32.1.0",
-        "vite": "^8.3.8",
+        "vite": "^8.4.1",
         "vitepress": "^2.0.0-alpha.21",
         "vitepress-plugin-group-icons": "^1.8.2",
-        "vue": "^3.5.46"
+        "vue": "^3.5.47"
       },
       "check": {
         "@arethetypeswrong/cli": "^0.18.5",
         "@lumirelle/linter-config": "^0.1.0",
         "@lumirelle/linter-plugins-eslint": "^0.1.0",
         "@lumirelle/linter-plugins-oxlint": "^0.1.0",
-        "eslint": "^10.15.0",
-        "knip": "^6.48.0",
-        "oxfmt": "^0.80.0",
-        "oxlint": "^1.95.0",
-        "oxlint-tsgolint": "^7.0.2008",
+        "eslint": "^10.16.0",
+        "knip": "^6.52.0",
+        "oxfmt": "^0.81.0",
+        "oxlint": "^1.96.0",
+        "oxlint-tsgolint": "^7.0.2009",
         "publint": "^0.3.25"
       },
       "test": {
-        "@vitest/coverage-v8": "^5.1.1",
+        "@vitest/coverage-v8": "^5.1.2",
         "tsnapi": "^1.6.1",
-        "vitest": "^5.1.1"
+        "vitest": "^5.1.2"
       },
       "release": {
         "bumpp": "^12.3.0",
         "changelogithub": "^15.0.5",
-        "pkg-pr-new": "^0.0.94"
+        "pkg-pr-new": "^0.0.95"
       }
     }
   },
