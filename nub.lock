@@ -106,8 +106,8 @@ catalogs:
       version: 5.1.2
   types:
     '@lumirelle/tsconfig':
-      specifier: ^0.1.6
-      version: 0.1.6
+      specifier: ^0.2.0
+      version: 0.2.0
     '@types/node':
       specifier: ^26.6.11
       version: 26.6.11
@@ -138,7 +138,7 @@ importers:
         version: 0.1.0(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)
       '@lumirelle/tsconfig':
         specifier: catalog:types
-        version: 0.1.6(typescript@6.0.3-bridge.22.tsgo.7.0.2)
+        version: 0.2.0(typescript@6.0.3-bridge.22.tsgo.7.0.2)
       '@types/node':
         specifier: catalog:types
         version: 26.6.11
@@ -192,7 +192,7 @@ importers:
         version: 1.2.4
       '@lumirelle/tsconfig':
         specifier: catalog:types
-        version: 0.1.6(typescript@6.0.3-bridge.22.tsgo.7.0.2)
+        version: 0.2.0(typescript@6.0.3-bridge.22.tsgo.7.0.2)
       '@shikijs/vitepress-twoslash':
         specifier: catalog:docs
         version: 4.6.0(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)
@@ -237,7 +237,7 @@ importers:
     devDependencies:
       '@lumirelle/tsconfig':
         specifier: catalog:types
-        version: 0.1.6(typescript@6.0.3-bridge.22.tsgo.7.0.2)
+        version: 0.2.0(typescript@6.0.3-bridge.22.tsgo.7.0.2)
       tsdown:
         specifier: catalog:build
         version: 0.23.8(@arethetypeswrong/core@0.18.5)(oxc-resolver@11.24.2)(publint@0.3.25)(typescript@6.0.3-bridge.22.tsgo.7.0.2)
@@ -252,7 +252,7 @@ importers:
         version: link:../packages/pkg-placeholder
       '@lumirelle/tsconfig':
         specifier: catalog:types
-        version: 0.1.6(typescript@6.0.3-bridge.22.tsgo.7.0.2)
+        version: 0.2.0(typescript@6.0.3-bridge.22.tsgo.7.0.2)
       typescript:
         specifier: npm:typescript-native-bridge@^6.0.3-bridge.22.tsgo.7.0.2
         version: 6.0.3-bridge.22.tsgo.7.0.2
@@ -536,8 +536,8 @@ packages:
       oxlint:
         optional: true
 
-  '@lumirelle/tsconfig@0.1.6':
-    resolution: {integrity: sha512-DoLCGBi7qB5plBEkhuFsOc1NbgwNlHPPSwTaP2pFeIHdWJCT+UulcWOuylRdS7npxlqXDsm98DC4CL9oWW4kJg==}
+  '@lumirelle/tsconfig@0.2.0':
+    resolution: {integrity: sha512-CBDdCYr3fnCD+UjFgTcGR9buWpDziZFYRhotW4ni6T6TrpS2ogdFEujyc4ozxNsx8/wDFVF+HgLpKKKE8LaM+w==}
     engines: {bun: '>1', node: '>22'}
     peerDependencies:
       typescript: '>=6.0.2'
@@ -4677,7 +4677,7 @@ snapshots:
     transitivePeerDependencies:
       - '@typescript/native'
 
-  '@lumirelle/tsconfig@0.1.6(typescript@6.0.3-bridge.22.tsgo.7.0.2)':
+  '@lumirelle/tsconfig@0.2.0(typescript@6.0.3-bridge.22.tsgo.7.0.2)':
     dependencies:
       typescript: 6.0.3-bridge.22.tsgo.7.0.2
 
