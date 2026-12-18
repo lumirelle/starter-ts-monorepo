@@ -109,8 +109,8 @@ catalogs:
       specifier: ^0.2.0
       version: 0.2.0
     '@types/node':
-      specifier: ^26.6.11
-      version: 26.6.11
+      specifier: ^22.20.8
+      version: 22.20.8
     typescript:
       specifier: npm:typescript-native-bridge@^6.0.3-bridge.22.tsgo.7.0.2
       version: 6.0.3-bridge.22.tsgo.7.0.2
@@ -129,10 +129,10 @@ importers:
         version: 0.18.5
       '@lumirelle/linter-config':
         specifier: catalog:check
-        version: 0.1.0(@lumirelle/linter-plugins-eslint@0.1.0(eslint@10.16.0(jiti@2.7.0)))(@lumirelle/linter-plugins-oxlint@0.1.0(oxlint@1.96.0(oxlint-tsgolint@7.0.2009)))(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
+        version: 0.1.0(@lumirelle/linter-plugins-eslint@0.1.0(eslint@10.16.0(jiti@2.7.0)))(@lumirelle/linter-plugins-oxlint@0.1.0(oxlint@1.96.0(oxlint-tsgolint@7.0.2009)))(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)))
       '@lumirelle/linter-plugins-eslint':
         specifier: catalog:check
-        version: 0.1.0(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
+        version: 0.1.0(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)))
       '@lumirelle/linter-plugins-oxlint':
         specifier: catalog:check
         version: 0.1.0(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)
@@ -141,7 +141,7 @@ importers:
         version: 0.2.0(typescript@6.0.3-bridge.22.tsgo.7.0.2)
       '@types/node':
         specifier: catalog:types
-        version: 26.6.11
+        version: 22.20.8
       '@vitest/coverage-v8':
         specifier: catalog:test
         version: 5.1.2(vitest@5.1.2)
@@ -177,13 +177,13 @@ importers:
         version: 21.3.0
       tsnapi:
         specifier: catalog:test
-        version: 1.6.1(srvx@1.0.8)(vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
+        version: 1.6.1(srvx@1.0.8)(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)))
       typescript:
         specifier: npm:typescript-native-bridge@^6.0.3-bridge.22.tsgo.7.0.2
         version: 6.0.3-bridge.22.tsgo.7.0.2
       vitest:
         specifier: catalog:test
-        version: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
 
   docs:
     devDependencies:
@@ -216,19 +216,19 @@ importers:
         version: 6.0.3-bridge.22.tsgo.7.0.2
       unocss:
         specifier: catalog:docs
-        version: 66.13.1(@oxc-project/types@0.161.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 66.13.1(@oxc-project/types@0.161.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
       unplugin-vue-components:
         specifier: catalog:docs
-        version: 32.1.0(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2))
+        version: 32.1.0(rolldown@1.3.4)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2))
       vite:
         specifier: ^8.4.1
-        version: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+        version: 8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)
       vitepress:
         specifier: catalog:docs
-        version: 2.0.0-alpha.21(@types/node@26.6.11)(change-case@5.4.4)(jiti@2.7.0)(postcss@8.5.34)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(yaml@2.9.1)
+        version: 2.0.0-alpha.21(@types/node@22.20.8)(change-case@5.4.4)(jiti@2.7.0)(postcss@8.5.34)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(yaml@2.9.1)
       vitepress-plugin-group-icons:
         specifier: catalog:docs
-        version: 1.8.2(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 1.8.2(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
       vue:
         specifier: ^3.5.47
         version: 3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2)
@@ -1655,8 +1655,8 @@ packages:
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@22.20.8':
+    resolution: {integrity: sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9AkMJCT/t7jNNg/+91X+pOBGV9/PC1Qt78QXrnptUfkssoDQyWgsAA==}
 
   '@types/unist@3.0.3':
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
@@ -4014,8 +4014,8 @@ packages:
   unconfig@7.5.0:
     resolution: {integrity: sha512-oi8Qy2JV4D3UQ0PsopR28CzdQ3S/5A1zwsUwp/rosSbfhJ5z7b90bIyTwi/F7hCLD4SGcZVjDzd4XoUQcEanvA==}
 
-  undici-types@8.9.0:
-    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
+  undici-types@6.21.0:
+    resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
 
   unicode-emoji-modifier-base@1.0.0:
     resolution: {integrity: sha512-yLSH4py7oFH3oG/9K+XWrz1pSi3dfUrWEnInbxMfArOfc1+33BlGPQtLsOYwvdMy11AwUBetYuaRxSPqgkq+8g==}
@@ -4612,7 +4612,7 @@ snapshots:
     dependencies:
       '@braidai/lang': 1.1.2
 
-  '@lumirelle/linter-config@0.1.0(@lumirelle/linter-plugins-eslint@0.1.0(eslint@10.16.0(jiti@2.7.0)))(@lumirelle/linter-plugins-oxlint@0.1.0(oxlint@1.96.0(oxlint-tsgolint@7.0.2009)))(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))':
+  '@lumirelle/linter-config@0.1.0(@lumirelle/linter-plugins-eslint@0.1.0(eslint@10.16.0(jiti@2.7.0)))(@lumirelle/linter-plugins-oxlint@0.1.0(oxlint@1.96.0(oxlint-tsgolint@7.0.2009)))(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
       '@oxlint-flat-config/composer': 0.3.1(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(oxlint-flat-config@0.4.0(oxlint@1.96.0(oxlint-tsgolint@7.0.2009)))
       eslint-config-flat-gitignore: 2.4.0(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)
@@ -4621,21 +4621,21 @@ snapshots:
       globals: 17.15.0
       oxlint-flat-config: 0.4.0(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))
     optionalDependencies:
-      '@lumirelle/linter-plugins-eslint': 0.1.0(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
+      '@lumirelle/linter-plugins-eslint': 0.1.0(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)))
       '@lumirelle/linter-plugins-oxlint': 0.1.0(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)
       eslint: 10.16.0(jiti@2.7.0)(supports-color@7.2.0)
       oxlint: 1.96.0(oxlint-tsgolint@7.0.2009)
     transitivePeerDependencies:
       - vite-plus
 
-  '@lumirelle/linter-plugins-eslint@0.1.0(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))':
+  '@lumirelle/linter-plugins-eslint@0.1.0(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@vue/compiler-sfc@3.5.47)(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
       '@e18e/eslint-plugin': 0.8.1(eslint@10.16.0(jiti@2.7.0))(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)
       '@eslint-community/eslint-plugin-eslint-comments': 4.8.1(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)
       '@eslint/markdown': 8.0.3(supports-color@7.2.0)
       '@typescript-eslint/eslint-plugin': 8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)
       '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)
-      '@vitest/eslint-plugin': 1.6.28(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
+      '@vitest/eslint-plugin': 1.6.28(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)))
       eslint-merge-processors: 2.0.0(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)
       eslint-plugin-antfu: 3.3.1(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)
       eslint-plugin-command: 4.0.0(@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3-bridge.22.tsgo.7.0.2))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)
@@ -5306,9 +5306,9 @@ snapshots:
 
   '@types/ms@2.1.0': {}
 
-  '@types/node@26.6.11':
+  '@types/node@22.20.8':
     dependencies:
-      undici-types: 8.9.0
+      undici-types: 6.21.0
 
   '@types/unist@3.0.3': {}
 
@@ -5470,7 +5470,7 @@ snapshots:
     dependencies:
       '@unocss/core': 66.13.1
 
-  '@unocss/inspector@66.13.1(cac@7.1.1)(srvx@1.0.8)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@unocss/inspector@66.13.1(cac@7.1.1)(srvx@1.0.8)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@unocss/autocomplete': 66.13.1
@@ -5483,7 +5483,7 @@ snapshots:
       tinyglobby: 0.2.17
       unplugin-utils: 0.3.2
     optionalDependencies:
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@devframes/agentic'
       - ocache
@@ -5583,26 +5583,26 @@ snapshots:
     dependencies:
       '@unocss/core': 66.13.1
 
-  '@unocss/vite@66.13.1(cac@7.1.1)(srvx@1.0.8)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@unocss/vite@66.13.1(cac@7.1.1)(srvx@1.0.8)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@unocss/config': 66.13.1
       '@unocss/core': 66.13.1
-      '@unocss/inspector': 66.13.1(cac@7.1.1)(srvx@1.0.8)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@unocss/inspector': 66.13.1(cac@7.1.1)(srvx@1.0.8)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
       chokidar: 5.0.0
       magic-string: 1.4.5
       pathe: 2.0.3
       tinyglobby: 0.2.17
       unplugin-utils: 0.3.2
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@devframes/agentic'
       - ocache
 
-  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2))':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)
       vue: 3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2)
 
   '@vitest/coverage-v8@5.1.2(vitest@5.1.2)':
@@ -5615,9 +5615,9 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
 
-  '@vitest/eslint-plugin@1.6.28(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))':
+  '@vitest/eslint-plugin@1.6.28(@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
       '@typescript-eslint/scope-manager': 8.74.0
       '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)
@@ -5625,7 +5625,7 @@ snapshots:
     optionalDependencies:
       '@typescript-eslint/eslint-plugin': 8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3-bridge.22.tsgo.7.0.2))(eslint@10.16.0(jiti@2.7.0))(supports-color@7.2.0)(typescript@6.0.3-bridge.22.tsgo.7.0.2)
       typescript: 6.0.3-bridge.22.tsgo.7.0.2
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@typescript/native'
 
@@ -5635,14 +5635,14 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 2.1.1
 
-  '@vitest/mocker@5.1.2(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@vitest/mocker@5.1.2(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)
 
   '@vitest/pretty-format@5.1.2':
     dependencies:
@@ -7958,7 +7958,7 @@ snapshots:
   tslib@2.9.1:
     optional: true
 
-  tsnapi@1.6.1(srvx@1.0.8)(vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))):
+  tsnapi@1.6.1(srvx@1.0.8)(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))):
     dependencies:
       '@devframes/service-shiki': 1.4.0(devframe@1.4.0(cac@7.1.1))(srvx@1.0.8)
       '@vitest/utils': 5.1.2
@@ -7968,7 +7968,7 @@ snapshots:
       oxc-parser: 0.156.0
       tinyglobby: 0.2.17
     optionalDependencies:
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@devframes/agentic'
       - ocache
@@ -8023,7 +8023,7 @@ snapshots:
       quansync: 1.0.0
       unconfig-core: 7.5.0
 
-  undici-types@8.9.0: {}
+  undici-types@6.21.0: {}
 
   unicode-emoji-modifier-base@1.0.0: {}
 
@@ -8055,7 +8055,7 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.1.0
 
-  unocss@66.13.1(@oxc-project/types@0.161.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  unocss@66.13.1(@oxc-project/types@0.161.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@unocss/cli': 66.13.1
       '@unocss/core': 66.13.1
@@ -8074,7 +8074,7 @@ snapshots:
       '@unocss/transformer-compile-class': 66.13.1
       '@unocss/transformer-directives': 66.13.1
       '@unocss/transformer-variant-group': 66.13.1
-      '@unocss/vite': 66.13.1(cac@7.1.1)(srvx@1.0.8)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@unocss/vite': 66.13.1(cac@7.1.1)(srvx@1.0.8)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@devframes/agentic'
       - ocache
@@ -8085,7 +8085,7 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin-vue-components@32.1.0(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2)):
+  unplugin-vue-components@32.1.0(rolldown@1.3.4)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2)):
     dependencies:
       chokidar: 5.0.0
       local-pkg: 1.2.1
@@ -8094,7 +8094,7 @@ snapshots:
       obug: 2.2.1
       picomatch: 4.0.7
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      unplugin: 3.7.0(rolldown@1.3.4)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
       unplugin-utils: 0.3.2
       vue: 3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2)
     transitivePeerDependencies:
@@ -8107,7 +8107,7 @@ snapshots:
       - unloader
       - webpack
 
-  unplugin@3.7.0(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  unplugin@3.7.0(rolldown@1.3.4)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.1
@@ -8115,7 +8115,7 @@ snapshots:
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
       rolldown: 1.3.4
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)
 
   update-browserslist-db@1.4.0(browserslist@4.29.6):
     dependencies:
@@ -8145,7 +8145,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1):
+  vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -8153,21 +8153,21 @@ snapshots:
       rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 22.20.8
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
       yaml: 2.9.1
 
-  vitepress-plugin-group-icons@1.8.2(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  vitepress-plugin-group-icons@1.8.2(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@iconify-json/logos': 1.2.21
       '@iconify-json/vscode-icons': 1.2.104
       '@iconify/utils': 3.1.8
     optionalDependencies:
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)
 
-  vitepress@2.0.0-alpha.21(@types/node@26.6.11)(change-case@5.4.4)(jiti@2.7.0)(postcss@8.5.34)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(yaml@2.9.1):
+  vitepress@2.0.0-alpha.21(@types/node@22.20.8)(change-case@5.4.4)(jiti@2.7.0)(postcss@8.5.34)(typescript@6.0.3-bridge.22.tsgo.7.0.2)(yaml@2.9.1):
     dependencies:
       '@docsearch/css': 4.7.1
       '@docsearch/js': 4.7.1
@@ -8175,7 +8175,7 @@ snapshots:
       '@iconify-json/simple-icons': 1.2.105
       '@shikijs/transformers': 4.6.0
       '@types/markdown-it': 14.2.0
-      '@vitejs/plugin-vue': 6.1.1(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2))
+      '@vitejs/plugin-vue': 6.1.1(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2))
       '@vue/devtools-api': 8.2.1
       '@vue/shared': 3.5.47
       '@vueuse/core': 15.1.0(vue@3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2))
@@ -8184,7 +8184,7 @@ snapshots:
       mark.js: 8.11.1
       minisearch: 7.2.0
       shiki: 4.6.0
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)
       vue: 3.5.47(typescript@6.0.3-bridge.22.tsgo.7.0.2)
     optionalDependencies:
       postcss: 8.5.34
@@ -8209,10 +8209,10 @@ snapshots:
       - tsx
       - universal-cookie
 
-  vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@vitest/mocker': 5.1.2(vite@8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -8223,10 +8223,10 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 22.20.8
       '@vitest/coverage-v8': 5.1.2(vitest@5.1.2)
     transitivePeerDependencies:
       - msw
