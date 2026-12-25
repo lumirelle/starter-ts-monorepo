@@ -1,7 +1,4 @@
 {
-  "references": [
-    { "path": "./packages/pkg-placeholder/tsconfig.lib.json" },
-    { "path": "./tsconfig.node.json" }
-  ],
+  "references": [{ "path": "./packages/pkg-placeholder/tsconfig.lib.json" }, { "path": "./tsconfig.node.json" }],
   "files": []
 }

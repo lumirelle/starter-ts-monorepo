@@ -1,19 +1,24 @@
 {
   "name": "@lumirelle/pkg-placeholder",
-  "type": "module",
   "version": "0.0.0",
   "description": "_description_",
-  "author": "Lumirelle <lumirelle@outlook.com>",
-  "license": "MIT",
-  "funding": "https://github.com/sponsors/lumirelle",
+  "keywords": [],
   "homepage": "https://github.com/lumirelle/pkg-placeholder#readme",
+  "bugs": "https://github.com/lumirelle/pkg-placeholder/issues",
+  "license": "MIT",
+  "author": "Lumirelle <lumirelle@outlook.com>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/lumirelle/pkg-placeholder.git"
   },
-  "bugs": "https://github.com/lumirelle/pkg-placeholder/issues",
-  "keywords": [],
+  "funding": "https://github.com/sponsors/lumirelle",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
   "sideEffects": false,
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
   "exports": {
     ".": {
       "import": {
@@ -23,21 +28,16 @@
     },
     "./package.json": "./package.json"
   },
-  "module": "./dist/index.mjs",
-  "types": "./dist/index.d.mts",
-  "files": [
-    "dist"
-  ],
-  "engines": {
-    "node": "^22 || ^24 || >=26",
-    "bun": ">1"
-  },
   "publishConfig": {
     "access": "public"
   },
   "devDependencies": {
-    "@lumirelle/tsconfig": "catalog:types",
+    "@lumirelle/code-style": "catalog:check",
     "tsdown": "catalog:build",
     "typescript": "catalog:types"
+  },
+  "engines": {
+    "bun": ">1",
+    "node": "^22 || ^24 || >=26"
   }
 }

@@ -1,10 +1,10 @@
 {
   "name": "docs",
-  "type": "module",
   "private": true,
+  "type": "module",
   "devDependencies": {
     "@iconify-json/svg-spinners": "catalog:docs",
-    "@lumirelle/tsconfig": "catalog:types",
+    "@lumirelle/code-style": "catalog:check",
     "@shikijs/vitepress-twoslash": "catalog:docs",
     "@unocss/reset": "catalog:docs",
     "@vueuse/core": "catalog:docs",

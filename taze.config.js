@@ -3,7 +3,7 @@ import { basename, dirname, join } from 'node:path'
 import { builtinManifests, defineConfig } from 'taze'
 
 function findBuiltinManifest(type) {
-  const manifest = builtinManifests.find(m => m.type === type)
+  const manifest = builtinManifests.find((m) => m.type === type)
   if (!manifest) throw new Error(`taze: expected a built-in manifest of type "${type}"`)
   return manifest
 }
@@ -13,7 +13,7 @@ const bunWorkspaceManifest = findBuiltinManifest('bun-workspace')
 
 /**
  * Nub declares workspace catalogs in `package.json` under `workspaces.catalog` /
- * `workspaces.catalogs` — the shape Bun uses — but marks ownership with
+ * `workspaces.catalogs` â€” the shape Bun uses â€” but marks ownership with
  * `nub.lock` instead of `bun.lock`, which is the marker taze gates its built-in
  * Bun catalog reader on. Claim such a `package.json` and reuse that reader,
  * passing the already-parsed `raw` so the catalog write and the package.json
@@ -41,8 +41,9 @@ const nubWorkspaceManifest = {
     const catalogs = await bunWorkspaceManifest.load(relative, options, shouldUpdate, raw)
     return [...catalogs, ...packages]
   },
-  // Writes are routed by `type` to the built-in package.json / bun-workspace writers.
-  async write() {},
+  async write() {
+    // Writes are routed by `type` to the built-in package.json / bun-workspace writers.
+  },
 }
 
 export default defineConfig({

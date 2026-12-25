@@ -1,15 +1,6 @@
 {
-  "type": "module",
   "version": "0.0.0",
   "private": true,
-  "packageManager": "nub@0.11.3",
-  "devEngines": {
-    "packageManager": {
-      "name": "nub",
-      "version": "^0.11.3",
-      "onFail": "ignore"
-    }
-  },
   "workspaces": {
     "packages": [
       "docs",
@@ -21,9 +12,8 @@
         "taze": "^21.3.0"
       },
       "types": {
-        "@lumirelle/tsconfig": "^0.2.0",
         "@types/node": "^22.20.8",
-        "typescript": "npm:typescript-native-bridge@^6.0.3-bridge.22.tsgo.7.0.2"
+        "typescript": "^7.1.2"
       },
       "build": {
         "tsdown": "^0.23.8"
@@ -45,15 +35,12 @@
       },
       "check": {
         "@arethetypeswrong/cli": "^0.18.5",
-        "@lumirelle/linter-config": "^0.1.0",
-        "@lumirelle/linter-plugins-eslint": "^0.1.0",
-        "@lumirelle/linter-plugins-oxlint": "^0.1.0",
-        "eslint": "^10.16.0",
+        "@lumirelle/code-style": "^0.2.0-beta.9",
         "knip": "^6.52.0",
-        "oxfmt": "^0.81.0",
-        "oxlint": "^1.96.0",
-        "oxlint-tsgolint": "^7.0.2009",
-        "publint": "^0.3.25"
+        "oxfmt": "^0.84.0",
+        "oxlint": "^1.99.0",
+        "publint": "^0.3.25",
+        "tsrs": "^7.1.0"
       },
       "test": {
         "@vitest/coverage-v8": "^5.1.2",
@@ -67,31 +54,35 @@
       }
     }
   },
+  "type": "module",
   "devDependencies": {
     "@arethetypeswrong/cli": "catalog:check",
-    "@lumirelle/linter-config": "catalog:check",
-    "@lumirelle/linter-plugins-eslint": "catalog:check",
-    "@lumirelle/linter-plugins-oxlint": "catalog:check",
-    "@lumirelle/tsconfig": "catalog:types",
+    "@lumirelle/code-style": "catalog:check",
     "@types/node": "catalog:types",
     "@vitest/coverage-v8": "catalog:test",
     "bumpp": "catalog:release",
     "changelogithub": "catalog:release",
-    "eslint": "catalog:check",
     "knip": "catalog:check",
     "oxfmt": "catalog:check",
     "oxlint": "catalog:check",
-    "oxlint-tsgolint": "catalog:check",
     "pkg-pr-new": "catalog:release",
     "publint": "catalog:check",
     "taze": "catalog:dev",
     "tsnapi": "catalog:test",
+    "tsrs": "catalog:check",
     "typescript": "catalog:types",
     "vitest": "catalog:test"
   },
   "overrides": {
-    "typescript": "catalog:types",
     "vite": "catalog:docs",
     "vue": "catalog:docs"
-  }
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "nub",
+      "version": "^0.11.3",
+      "onFail": "ignore"
+    }
+  },
+  "packageManager": "nub@0.11.3"
 }

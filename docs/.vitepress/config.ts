@@ -1,19 +1,20 @@
-import type { DefaultTheme } from 'vitepress'
 import { fileURLToPath } from 'node:url'
 import { transformerTwoslash } from '@shikijs/vitepress-twoslash'
 import UnoCSS from 'unocss/vite'
 import Components from 'unplugin-vue-components/vite'
+import type { DefaultTheme } from 'vitepress'
 import { defineConfig } from 'vitepress'
-import {
-  groupIconMdPlugin,
-  groupIconVitePlugin as GroupIconVitePlugin,
-} from 'vitepress-plugin-group-icons'
+import { groupIconMdPlugin, groupIconVitePlugin as GroupIconVitePlugin } from 'vitepress-plugin-group-icons'
 import { version } from '../../package.json'
 
 const GUIDES: DefaultTheme.NavItemWithLink[] & DefaultTheme.SidebarItem[] = [
   { text: 'Getting Started', link: '/guide/' },
   { text: 'Installation & Usage', link: '/guide/install' },
 ]
+
+const componentsDir = fileURLToPath(new URL('components', import.meta.url))
+const componentsDts = fileURLToPath(new URL('../components.d.ts', import.meta.url))
+const unoConfig = fileURLToPath(new URL('uno.config.ts', import.meta.url))
 
 const VERSIONS: (DefaultTheme.NavItemWithLink | DefaultTheme.NavItemChildren)[] = [
   { text: `v${version} (current)`, link: '/' },
@@ -36,10 +37,7 @@ export default defineConfig({
     // ['meta', { property: 'og:description', content: '_description_' }],
     // ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     // ['meta', { name: 'twitter:image', content: '' }],
-    [
-      'meta',
-      { name: 'viewport', content: 'width=device-width, initial-scale=1.0, viewport-fit=cover' },
-    ],
+    ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1.0, viewport-fit=cover' }],
   ],
 
   themeConfig: {
@@ -73,12 +71,12 @@ export default defineConfig({
     },
     plugins: [
       Components({
-        dirs: [fileURLToPath(new URL('components', import.meta.url))],
-        dts: fileURLToPath(new URL('../components.d.ts', import.meta.url)),
+        dirs: [componentsDir],
+        dts: componentsDts,
         include: [/\.vue$/, /\.vue\?vue/, /\.md$/],
         extensions: ['vue', 'md'],
       }),
-      UnoCSS(fileURLToPath(new URL('uno.config.ts', import.meta.url))),
+      UnoCSS(unoConfig),
       GroupIconVitePlugin(),
     ],
   },
@@ -90,7 +88,7 @@ export default defineConfig({
     },
     codeTransformers: [transformerTwoslash()],
     languages: ['js', 'jsx', 'ts', 'tsx'],
-    config: md => {
+    config: (md) => {
       md.use(groupIconMdPlugin)
     },
   },

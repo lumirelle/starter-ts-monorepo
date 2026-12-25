@@ -1,10 +1,10 @@
 {
   "name": "playground",
-  "type": "module",
   "private": true,
+  "type": "module",
   "devDependencies": {
+    "@lumirelle/code-style": "catalog:check",
     "@lumirelle/pkg-placeholder": "workspace:*",
-    "@lumirelle/tsconfig": "catalog:types",
     "typescript": "catalog:types"
   }
 }
