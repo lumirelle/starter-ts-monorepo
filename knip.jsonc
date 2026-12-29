@@ -2,8 +2,6 @@
   "ignoreFiles": [
     // Snapshots
     "test/__snapshots__/**",
-    // Loaded by taze at runtime; knip has no plugin for it
-    "taze.config.js",
   ],
   "ignoreDependencies": [
     // Build tools
@@ -13,8 +11,6 @@
     "oxfmt",
     "publint",
     "tsrs",
-    // Node.js dependencies manager
-    "taze",
     // Node.js releasing tools
     "bumpp",
     "changelogithub",

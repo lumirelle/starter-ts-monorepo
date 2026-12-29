@@ -4,4 +4,4 @@
 _.path = ['{{config_root}}/node_modules/.bin']
 
 [tasks.play]
-run = "nub ./src/index.ts"
+run = "node ./src/index.ts"

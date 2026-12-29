@@ -1,59 +1,6 @@
 {
   "version": "0.0.0",
   "private": true,
-  "workspaces": {
-    "packages": [
-      "docs",
-      "playground",
-      "packages/*"
-    ],
-    "catalogs": {
-      "dev": {
-        "taze": "^21.3.0"
-      },
-      "types": {
-        "@types/node": "^22.20.8",
-        "typescript": "^7.1.2"
-      },
-      "build": {
-        "tsdown": "^0.23.8"
-      },
-      "docs": {
-        "@iconify-json/svg-spinners": "^1.2.4",
-        "@shikijs/vitepress-twoslash": "^4.6.0",
-        "@unocss/reset": "^66.13.1",
-        "@vueuse/core": "^15.1.0",
-        "floating-vue": "^5.4.0",
-        "oxc-minify": "^0.161.0",
-        "pinia": "^4.1.0",
-        "unocss": "^66.13.1",
-        "unplugin-vue-components": "^32.1.0",
-        "vite": "^8.4.1",
-        "vitepress": "^2.0.0-alpha.21",
-        "vitepress-plugin-group-icons": "^1.8.2",
-        "vue": "^3.5.47"
-      },
-      "check": {
-        "@arethetypeswrong/cli": "^0.18.5",
-        "@lumirelle/code-style": "^0.2.0-beta.9",
-        "knip": "^6.52.0",
-        "oxfmt": "^0.84.0",
-        "oxlint": "^1.99.0",
-        "publint": "^0.3.25",
-        "tsrs": "^7.1.0"
-      },
-      "test": {
-        "@vitest/coverage-v8": "^5.1.2",
-        "tsnapi": "^1.6.1",
-        "vitest": "^5.1.2"
-      },
-      "release": {
-        "bumpp": "^12.3.0",
-        "changelogithub": "^15.0.5",
-        "pkg-pr-new": "^0.0.95"
-      }
-    }
-  },
   "type": "module",
   "devDependencies": {
     "@arethetypeswrong/cli": "catalog:check",
@@ -67,22 +14,9 @@
     "oxlint": "catalog:check",
     "pkg-pr-new": "catalog:release",
     "publint": "catalog:check",
-    "taze": "catalog:dev",
     "tsnapi": "catalog:test",
     "tsrs": "catalog:check",
     "typescript": "catalog:types",
     "vitest": "catalog:test"
-  },
-  "overrides": {
-    "vite": "catalog:docs",
-    "vue": "catalog:docs"
-  },
-  "devEngines": {
-    "packageManager": {
-      "name": "nub",
-      "version": "^0.11.3",
-      "onFail": "ignore"
-    }
-  },
-  "packageManager": "nub@0.11.3"
+  }
 }

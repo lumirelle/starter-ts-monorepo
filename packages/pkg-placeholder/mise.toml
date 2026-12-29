@@ -10,4 +10,4 @@ run = "tsdown --tsconfig tsconfig.lib.json --watch"
 run = "tsdown --tsconfig tsconfig.lib.json"
 
 [tasks.start]
-run = "nub ./src/index.ts"
+run = "node ./src/index.ts"

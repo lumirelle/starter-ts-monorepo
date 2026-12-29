@@ -1,0 +1,12 @@
+diff --git a/dist/workspace-BxyYbU9u.mjs b/dist/workspace-BxyYbU9u.mjs
+--- a/dist/workspace-BxyYbU9u.mjs
++++ b/dist/workspace-BxyYbU9u.mjs
+@@ -73,7 +73,7 @@
+ * declares any.
+ */
+ function readWorkspacePatterns(cwd) {
+-	const pnpmPath = join(cwd, "pnpm-workspace.yaml");
++	const pnpmPath = existsSync(join(cwd, "aube-workspace.yaml")) ? join(cwd, "aube-workspace.yaml") : join(cwd, "pnpm-workspace.yaml");
+ 	if (existsSync(pnpmPath)) {
+ 		const patterns = parsePnpmWorkspaceYaml(readFileSync(pnpmPath, "utf-8"));
+ 		if (patterns.length) return patterns;
