@@ -8,5 +8,3 @@ hero:
       text: Get Started
       link: /guide/
 ---
-
-Hello

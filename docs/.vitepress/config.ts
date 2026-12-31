@@ -21,7 +21,7 @@ const VERSIONS: (DefaultTheme.NavItemWithLink | DefaultTheme.NavItemChildren)[] 
   { text: `Release Notes`, link: 'https://github.com/lumirelle/pkg-placeholder/releases' },
   {
     text: `Contributing`,
-    link: 'https://github.com/lumirelle/pkg-placeholder/blob/main/CONTRIBUTING.md',
+    link: 'https://github.com/lumirelle/.github/blob/main/CONTRIBUTING.md',
   },
 ]
 
@@ -31,7 +31,7 @@ export default defineConfig({
   head: [
     // ['meta', { name: 'theme-color', content: '#ffffff' }],
     // ['link', { rel: 'icon', href: '/logo.svg', type: 'image/svg+xml' }],
-    ['meta', { name: 'author', content: 'Anthony Fu' }],
+    ['meta', { name: 'author', content: 'Lumirelle' }],
     // ['meta', { property: 'og:title', content: '' }],
     // ['meta', { property: 'og:image', content: '' }],
     // ['meta', { property: 'og:description', content: '_description_' }],
@@ -43,11 +43,14 @@ export default defineConfig({
   themeConfig: {
     // logo: '/logo.svg',
     nav: [
-      { text: 'Guide', items: [{ items: GUIDES }] },
+      { text: 'Guide', items: GUIDES },
       { text: `v${version}`, items: VERSIONS },
     ],
     sidebar: {
       '/': [{ text: 'Guide', items: GUIDES }],
+    },
+    outline: {
+      level: [2, 3],
     },
     editLink: {
       pattern: 'https://github.com/lumirelle/pkg-placeholder/edit/main/docs/:path',
@@ -59,7 +62,7 @@ export default defineConfig({
     socialLinks: [{ icon: 'github', link: 'https://github.com/lumirelle/pkg-placeholder' }],
     footer: {
       message: 'Released under the MIT License.',
-      copyright: 'Copyright © 2025-PRESENT Anthony Fu.',
+      copyright: 'Copyright © 2025-PRESENT Lumirelle.',
     },
   },
 
